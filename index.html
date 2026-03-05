@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio – Bayron Linares</title>
+
+  <!-- ✅ Ajusta la ruta según tu carpeta real: CSS/style.css o css/style.css -->
+  <link rel="stylesheet" href=" CSS/styles.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">Mi portafolio</div>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="#contacto">Contáctame</a>
+  </nav>
+
+  <!-- HERO / BANNER -->
+  <header id="inicio" class="banner">
+    <!-- ✅ En tu CSS está como .banner-texto -->
+    <div class="banner-texto">
+      <h1>No tengo límites en la creatividad</h1>
+      <p>Imagina, diseña y construye</p>
+
+      <div class="cta-group">
+        <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+        <a class="btn-secundario" href="#sobre">Sobre mí</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ✅ UN SOLO MAIN con todo el contenido -->
+  <main>
+
+    <!-- SOBRE MI -->
+    <section id="sobre" class="container panel">
+      <h2>Perfil</h2>
+      <p>
+        Bayron Linares es un profesional creativo especializado en diseño, marketing digital y producción audiovisual.
+        Cuenta con experiencia en la creación de estrategias de comunicación, desarrollo de contenidos y construcción
+        de marcas, combinando creatividad, tecnología e inteligencia artificial para generar proyectos visuales
+        innovadores y de alto impacto.
+      </p>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis servicios</h2>
+
+      <!-- ✅ Los artículos deben ir DENTRO del contenedor .tarjetas -->
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Diseño Web</h3>
+          <p>Desarrollo sitios modernos y adaptativos con HTML, CSS y buenas prácticas de accesibilidad.</p>
+        </article>
+
+        <article class="card">
+          <h3>Creador de contenido</h3>
+          <p>Creo contenido para marcas y propongo ideas que se adapten a diferentes formatos y objetivos.</p>
+        </article>
+
+        <article class="card">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias visuales que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+
+        <!-- ✅ Tabla corregida: 3 columnas consistentes + cierres correctos -->
+        <tbody>
+          <tr>
+            <td>HTML &amp; CSS</td>
+            <td>Avanzado</td>
+            <td>5 años</td>
+          </tr>
+          <tr>
+            <td>Photoshop / Illustrator</td>
+            <td>Avanzado</td>
+            <td>5 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+
+      <div class="grid">
+        <article class="card">
+          <img src="IMG/proyecto-1.png" alt="Miniatura del Proyecto 1" />
+          <div class="card-content">
+            <h3>Proyecto 1 – App Salud</h3>
+            <ol>
+              <li>Investigación con usuarios.</li>
+              <li>Prototipo de alta fidelidad.</li>
+              <li>Entrega a desarrollo.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="IMG/freepik__create-cinematic-epic-visual-scene-inspired-by-a-j__6219.png"
+            alt="Miniatura del Proyecto 2"
+          />
+          <div class="card-content">
+            <h3>Proyecto 2 – Ecommerce</h3>
+            <ol>
+              <li>Arquitectura de información.</li>
+              <li>Checkout optimizado.</li>
+              <li>Pruebas A/B.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="IMG/freepik__create-cinematic-epic-visual-scene-inspired-by-a-j__6219.png"
+            alt="Miniatura del Proyecto 3"
+          />
+          <div class="card-content">
+            <h3>Proyecto 3 – Branding</h3>
+            <ol>
+              <li>Naming y tono de marca.</li>
+              <li>Logo + sistema gráfico.</li>
+              <li>Guía de uso.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="#" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="#" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="#" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Bayron Linares. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
